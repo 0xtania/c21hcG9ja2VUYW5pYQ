@@ -12,51 +12,60 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Tania =====
-[1]Tania       |09:16:33 | 26-12-2026| login OK @taniaawidiani | score=4940 rank=874
-[1]Tania       |09:16:33 | 26-12-2026| serverTime=2026-12-26T09:16:33.000Z local=2026-12-26T09:16:33.418Z
+[1]Tania       |09:40:44 | 27-12-2026| login OK @taniaawidiani | score=4990 rank=852
+[1]Tania       |09:40:44 | 27-12-2026| serverTime=2026-12-27T09:40:44.000Z local=2026-12-27T09:40:44.795Z
 --> [1]Tania menjalankan: Claim Daily
-[1]Tania       |09:16:34 | 26-12-2026| daily: OK +10 poin score=4950
---> [1]Tania menjalankan: Auto All Tasks (4 pending)
-[1]Tania       |09:16:36 | 26-12-2026| [1/4] 10af55bd (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213668
-[1]Tania       |09:16:36 | 26-12-2026| delay 10s...
-[1]Tania       |09:16:47 | 26-12-2026| [2/4] f566305b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":20,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213668 | proof=https://x.com/taniaawidiani/status/2136752517897288092
-[1]Tania       |09:16:47 | 26-12-2026| delay 10s...
-[1]Tania       |09:16:59 | 26-12-2026| [3/4] 2f2eb27b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213668 | proof=https://x.com/taniaawidiani/status/2136752796794967029
-[1]Tania       |09:16:59 | 26-12-2026| delay 10s...
-[1]Tania       |09:17:10 | 26-12-2026| [4/4] d6ccadfc (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/taniaawidiani/status/2136752890612145244
-[1]Tania       |09:17:10 | 26-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Tania       |09:17:10 | 26-12-2026| [1/1] 10af55bd (repost) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Tania       |09:40:46 | 27-12-2026| daily: OK +10 poin score=5000
+--> [1]Tania menjalankan: Auto All Tasks (3 pending)
+[1]Tania       |09:40:47 | 27-12-2026| [1/3] b2a10bb6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b2a10bb6-d4fe-4c51-8c67-d844d8ad6dca","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213711777108761 | proof=https://x.com/taniaawidiani/status/2137120930446134443
+[1]Tania       |09:40:47 | 27-12-2026| delay 10s...
+[1]Tania       |09:40:58 | 27-12-2026| [2/3] d75d18d3 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b2a10bb6-d4fe-4c51-8c67-d844d8ad6dca","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213711777108761 | proof=https://x.com/taniaawidiani/status/2137121026855228977
+[1]Tania       |09:40:58 | 27-12-2026| delay 10s...
+[1]Tania       |09:41:11 | 27-12-2026| [3/3] 55678f5a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b2a10bb6-d4fe-4c51-8c67-d844d8ad6dca","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213711777108761 | proof=https://x.com/taniaawidiani/status/2137121004055195511
+[1]Tania       |09:41:11 | 27-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Tania       |09:41:12 | 27-12-2026| [1/1] b2a10bb6 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"b2a10bb6-d4fe-4c51-8c67-d844d8ad6dca","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2137117771087610 | proof=https://x.com/taniaawidiani/status/2137121269086323893
 --> [1]Tania menjalankan: Watch Anime
-[1]Tania       |09:17:10 | 26-12-2026| watch ERROR: watch-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Tania       |09:41:13 | 27-12-2026| watch: semua video sudah completed
 --> [1]Tania menjalankan: Read Article
-[1]Tania       |09:17:10 | 26-12-2026| news ERROR: news-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Tania       |09:41:14 | 27-12-2026| news: 38/38 artikel selesai dibaca
+[1]Tania       |09:41:15 | 27-12-2026| mint eligibility: {"userId":"1715409411714465792","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Tania       |09:41:15 | 27-12-2026| news: semua artikel sudah dibaca
 --> [1]Tania menjalankan: Quiz Anime
-[1]Tania       |09:17:10 | 26-12-2026| quiz ERROR: quizzes http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 --> [1]Tania menjalankan: Music Missions (realtime, bisa lama!)
-[1]Tania       |09:17:11 | 26-12-2026| music ERROR: music-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
-[1]Tania       |09:17:12 | 26-12-2026| missions ERROR: missions http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Tania       |09:41:16 | 27-12-2026| music: kedua misi sudah tercapai, stop
+[1]Tania       |09:41:16 | 27-12-2026| mission music-listens-10: sudah diklaim
+[1]Tania       |09:41:16 | 27-12-2026| mission music-minutes-30: sudah diklaim
+[1]Tania       |09:41:16 | 27-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Tania menjalankan: Claim Missions
-[1]Tania       |09:17:12 | 26-12-2026| missions ERROR: missions http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Tania       |09:41:16 | 27-12-2026| mission music-listens-10: sudah diklaim
+[1]Tania       |09:41:16 | 27-12-2026| mission music-minutes-30: sudah diklaim
+[1]Tania       |09:41:16 | 27-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Tania menjalankan: Check Eligibility
 
 --- eligibility [1]Tania ---
-  @taniaawidiani | score=4940 rank=874
-  tasks    [#######-------------] 2/6
-  missions: ERROR missions http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
-  quiz: ERROR quizzes http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
-  watch: ERROR watch-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
-  music: ERROR music-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
-  artikel: ERROR news-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
-  mint: ERROR mint-eligibility http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+  @taniaawidiani | score=4990 rank=852
+  tasks    [##########----------] 3/6
+  mission  music-listens-10:      claimed
+  mission  music-minutes-30:      claimed
+  mission  anime-completed-3:     claimed
+  quiz     [?]
+  watch    [####################] 22/17
+  music    [#################---] 11/13
+  artikel  [####################] 38/38
+  mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Tania menjalankan: Read Manga
-[1]Tania       |09:17:13 | 26-12-2026| manga ERROR: manga-history http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Tania       |09:41:19 | 27-12-2026| manga: 0/13 chapter belum completed
 --> [1]Tania menjalankan: Get Gift
-[1]Tania       |09:17:13 | 26-12-2026| gift ERROR: gifts http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Tania       |09:41:20 | 27-12-2026| gift: 3/12 belum diterima
+[1]Tania       |09:41:21 | 27-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Tania       |09:41:23 | 27-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Tania       |09:41:25 | 27-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Tania menjalankan: Setup Profile
-[1]Tania       |09:17:13 | 26-12-2026| profile ERROR: member-settings http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Tania       |09:41:28 | 27-12-2026| profile: bio="https://x.com/taniaawidiani" fav=amato rewardAt=1791686644
+[1]Tania       |09:41:28 | 27-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Tania menjalankan: Bind Wallet
-[1]Tania       |09:17:13 | 26-12-2026| wallet ERROR: member-settings http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Tania       |09:41:28 | 27-12-2026| wallet: sudah terikat 7VYPktxK9H... (solana)
 
 == RINGKASAN ==
-- Tania: daily=claimed | tasks OK 3/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/0 completed | gift 0/0 diterima | profile - | wallet -
+- Tania: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
