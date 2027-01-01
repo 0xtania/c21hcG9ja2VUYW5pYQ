@@ -12,45 +12,39 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Tania =====
-[1]Tania       |09:59:12 | 31-12-2026| login OK @taniaawidiani | score=5170 rank=793
-[1]Tania       |09:59:12 | 31-12-2026| serverTime=2026-12-31T09:59:12.000Z local=2026-12-31T09:59:12.904Z
+[1]Tania       |10:29:49 | 01-01-2027| login OK @taniaawidiani | score=5240 rank=757
+[1]Tania       |10:29:49 | 01-01-2027| serverTime=2027-01-01T10:29:49.000Z local=2027-01-01T10:29:49.549Z
 --> [1]Tania menjalankan: Claim Daily
-[1]Tania       |09:59:14 | 31-12-2026| daily: OK +10 poin score=5180
---> [1]Tania menjalankan: Auto All Tasks (6 pending)
-[1]Tania       |09:59:16 | 31-12-2026| [1/6] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/taniaawidiani/status/2138575202102151132
-[1]Tania       |09:59:16 | 31-12-2026| delay 10s...
-[1]Tania       |09:59:27 | 31-12-2026| [2/6] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/taniaawidiani/status/2138575334385647661
-[1]Tania       |09:59:27 | 31-12-2026| delay 10s...
-[1]Tania       |09:59:40 | 31-12-2026| [3/6] 27da4ad6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/taniaawidiani/status/2138575450595101509
-[1]Tania       |09:59:40 | 31-12-2026| delay 10s...
-[1]Tania       |09:59:52 | 31-12-2026| [4/6] 43e1f4f2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/taniaawidiani/status/2138575366169947298
-[1]Tania       |09:59:52 | 31-12-2026| delay 10s...
-[1]Tania       |10:00:03 | 31-12-2026| [5/6] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/taniaawidiani/status/2138575393223936994
-[1]Tania       |10:00:03 | 31-12-2026| delay 10s...
-[1]Tania       |10:00:15 | 31-12-2026| [6/6] 9b749cf7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213856577344258 | proof=https://x.com/taniaawidiani/status/2138575412033735888
-[1]Tania       |10:00:15 | 31-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Tania       |10:00:16 | 31-12-2026| [1/1] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"5173f730-8085-41f4-b192-54cdef9356f8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138565773442585 | proof=https://x.com/taniaawidiani/status/2138575406043566300
+[1]Tania       |10:29:50 | 01-01-2027| daily: OK +10 poin score=5250
+--> [1]Tania menjalankan: Auto All Tasks (3 pending)
+[1]Tania       |10:29:51 | 01-01-2027| [1/3] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/taniaawidiani/status/2138945239004794639
+[1]Tania       |10:29:51 | 01-01-2027| delay 10s...
+[1]Tania       |10:30:03 | 01-01-2027| [2/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/taniaawidiani/status/2138945574733488013
+[1]Tania       |10:30:03 | 01-01-2027| delay 10s...
+[1]Tania       |10:30:14 | 01-01-2027| [3/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/taniaawidiani/status/2138945391237540303
+[1]Tania       |10:30:14 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Tania       |10:30:15 | 01-01-2027| [1/1] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138943135317135 | proof=https://x.com/taniaawidiani/status/2138945427397533662
 --> [1]Tania menjalankan: Watch Anime
-[1]Tania       |10:00:16 | 31-12-2026| watch: semua video sudah completed
+[1]Tania       |10:30:15 | 01-01-2027| watch: semua video sudah completed
 --> [1]Tania menjalankan: Read Article
-[1]Tania       |10:00:17 | 31-12-2026| news: 38/38 artikel selesai dibaca
-[1]Tania       |10:00:18 | 31-12-2026| mint eligibility: {"userId":"1715409411714465792","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Tania       |10:00:18 | 31-12-2026| news: semua artikel sudah dibaca
+[1]Tania       |10:30:17 | 01-01-2027| news: 38/38 artikel selesai dibaca
+[1]Tania       |10:30:17 | 01-01-2027| mint eligibility: {"userId":"1715409411714465792","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Tania       |10:30:17 | 01-01-2027| news: semua artikel sudah dibaca
 --> [1]Tania menjalankan: Quiz Anime
 --> [1]Tania menjalankan: Music Missions (realtime, bisa lama!)
-[1]Tania       |10:00:20 | 31-12-2026| music: kedua misi sudah tercapai, stop
-[1]Tania       |10:00:20 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Tania       |10:00:20 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Tania       |10:00:20 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Tania       |10:30:19 | 01-01-2027| music: kedua misi sudah tercapai, stop
+[1]Tania       |10:30:19 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Tania       |10:30:19 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Tania       |10:30:19 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Tania menjalankan: Claim Missions
-[1]Tania       |10:00:20 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Tania       |10:00:20 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Tania       |10:00:20 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Tania       |10:30:19 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Tania       |10:30:19 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Tania       |10:30:19 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Tania menjalankan: Check Eligibility
 
 --- eligibility [1]Tania ---
-  @taniaawidiani | score=5170 rank=793
-  tasks    [#########-----------] 5/11
+  @taniaawidiani | score=5240 rank=757
+  tasks    [###########---------] 4/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -61,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Tania menjalankan: Read Manga
-[1]Tania       |10:00:23 | 31-12-2026| manga: 0/13 chapter belum completed
+[1]Tania       |10:30:21 | 01-01-2027| manga: 0/13 chapter belum completed
 --> [1]Tania menjalankan: Get Gift
-[1]Tania       |10:00:25 | 31-12-2026| gift: 3/12 belum diterima
-[1]Tania       |10:00:25 | 31-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Tania       |10:00:28 | 31-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Tania       |10:00:30 | 31-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Tania       |10:30:23 | 01-01-2027| gift: 3/12 belum diterima
+[1]Tania       |10:30:23 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Tania       |10:30:26 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Tania       |10:30:28 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Tania menjalankan: Setup Profile
-[1]Tania       |10:00:33 | 31-12-2026| profile: bio="https://x.com/taniaawidiani" fav=amato rewardAt=1791686644
-[1]Tania       |10:00:33 | 31-12-2026| profile: bonus sudah diklaim, skip
+[1]Tania       |10:30:31 | 01-01-2027| profile: bio="https://x.com/taniaawidiani" fav=amato rewardAt=1791686644
+[1]Tania       |10:30:31 | 01-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Tania menjalankan: Bind Wallet
-[1]Tania       |10:00:33 | 31-12-2026| wallet: sudah terikat 7VYPktxK9H... (solana)
+[1]Tania       |10:30:31 | 01-01-2027| wallet: sudah terikat 7VYPktxK9H... (solana)
 
 == RINGKASAN ==
-- Tania: daily=claimed | tasks OK 7/7 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Tania: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
